@@ -1,6 +1,21 @@
-# IPL 2026 Statistical Inference & Winner Prediction
+## Project Information
 
-A rigorous statistical analysis of IPL 2026 match and player performance data using classical inferential statistics, hypothesis testing, regression analysis, and predictive ranking models.
+**Course Project:** Statistical Inference
+
+**Institution:** IIT Kharagpur
+
+**Team Size:** 3 Members
+
+**Data Coverage:** IPL 2026 season data collected up to mid-season (through the date of analysis).
+
+This project applies classical statistical inference techniques to analyze team and player performance, test cricket-related hypotheses, and explore predictive indicators using IPL 2026 match data.
+
+# IPL 2026 Statistical Inference Analysis
+
+A course project completed as part of the Statistical Inference curriculum(sem 4) at IIT Kharagpur.
+
+The project analyzes IPL 2026 match and player statistics using hypothesis testing, confidence intervals, regression analysis, and exploratory data analysis. The study is based on data available up to the midpoint of the IPL 2026 season.
+
 
 ## Overview
 
@@ -37,57 +52,45 @@ The analysis covers:
 
 ## Mathematical Formulation
 
+## Mathematical Formulation
+
 ### One-Sample Z-Test
 
-[
-H_0:\mu = \mu_0
-]
+**Null Hypothesis (H₀):** μ = μ₀
 
-[
-H_1:\mu \neq \mu_0
-]
+**Alternative Hypothesis (H₁):** μ ≠ μ₀
 
-[
-Z = \frac{\bar X - \mu_0}{\sigma/\sqrt{n}}
-]
+**Test Statistic:**
+
+Z = (X̄ − μ₀)/(σ/√n)
 
 ---
 
 ### Welch Two-Sample t-Test
 
-[
-H_0:\mu_1=\mu_2
-]
+**H₀:** μ₁ = μ₂
 
-[
-H_1:\mu_1\neq\mu_2
-]
+**H₁:** μ₁ ≠ μ₂
 
 ---
 
 ### Chi-Square Variance Test
 
-[
-\chi^2=\frac{(n-1)S^2}{\sigma_0^2}
-]
+**Test Statistic:**
+
+χ² = (n − 1)S²/σ₀²
 
 ---
 
 ### Linear Regression
 
-[
-Y=\beta_0+\beta_1X+\varepsilon
-]
+**Model:**
 
-Hypothesis:
+Y = β₀ + β₁X + ε
 
-[
-H_0:\beta_1=0
-]
+**H₀:** β₁ = 0
 
-[
-H_1:\beta_1\neq0
-]
+**H₁:** β₁ ≠ 0
 
 ---
 
@@ -121,8 +124,11 @@ bash python main.py
 - Matplotlib
 - Seaborn
 
-## Author
+## Team
 
-Ayush Kumar Sahu
+- Ayush Kumar Sahu
+- Sharda Saw
+- Yashika Shivhare
+
 Mathematics & Computing
 Indian Institute of Technology Kharagpur
