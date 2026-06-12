@@ -1,0 +1,16 @@
+position,batsman,team,matches,innings,runs,impact,average,strike_rate,not_outs,high_score,balls_faced,hundreds,fifties,ducks,fours,sixes
+1,Yashasvi Jaiswal,RR,3,3,170,148.9,170,163.46,2,77,104,0,2,0,19,8
+2,Sameer Rizvi,DC,3,3,160,188.2,80,161.61,1,90,99,0,2,1,12,11
+3,Angkrish Raghuvanshi,KKR,4,4,155,108.5,51.66,158.16,1,52,98,0,2,0,17,6
+4,Heinrich Klaasen,SRH,3,3,145,124.2,48.33,147.95,0,62,98,0,2,0,11,4
+5,Ajinkya Rahane,KKR,4,4,124,101.1,41.33,155,1,67,80,0,1,0,8,7
+6,Vaibhav Sooryavanshi,RR,3,3,122,140.3,40.66,248.97,0,52,49,0,1,0,10,11
+7,Rohit Sharma,MI,3,3,118,123.5,39.33,168.57,0,78,70,0,1,0,11,7
+8,Jos Buttler,GT,3,3,116,100.1,38.66,156.75,0,52,74,0,1,0,11,7
+9,Devdutt Padikkal,RCB,2,2,111,118.1,55.5,201.81,0,61,55,0,2,0,12,6
+10,Shubman Gill,GT,2,2,109,66.2,54.5,151.38,0,70,72,0,1,0,10,5
+11,Cooper Connolly,PBKS,3,2,108,116.4,108,163.63,1,72,66,0,1,0,11,5
+12,Sarfaraz Khan,CSK,3,3,99,156,33,202.04,0,50,49,0,1,0,16,4
+13,Ryan Rickelton,MI,3,3,98,100.2,32.66,168.96,0,81,58,0,1,0,6,9
+14,Sai Sudharsan,GT,3,3,98,85.1,32.66,158.06,0,73,62,0,1,0,13,3
+15,Virat Kohli,RCB,2,2,97,71.1,97,173.21,1,69,56,0,1,0,7,6
